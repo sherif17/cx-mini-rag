@@ -1,0 +1,11 @@
+qid,question,answer_doc,keywords
+1,How long do refunds take for card payments?,refunds.txt,"refund,card,5,10,business days"
+2,"If I paid cash on delivery, how do I get my refund?",refunds.txt,"cash on delivery,wallet credit"
+3,My shipment has not updated for more than 24 hours. What should the agent do first?,delivery.txt,"last scan,24 hours,courier ticket"
+4,Delivery is more than 48 hours late. What options can we offer?,delivery.txt,"48 hours,reshipment,cancel,refund,updates"
+5,I didn't receive the password reset email. What steps should be taken?,account_access.txt,"spam,resend,10 minutes"
+6,What identity checks are required before unlocking a locked account?,account_access.txt,"identity,order id,phone,last 4 digits,address"
+7,What is the first response SLA for high priority complaints?,complaints_sla.txt,"high,30 minutes,first response"
+8,When should a case be escalated to Tier 2?,complaints_sla.txt,"3+ times,payments,security,legal,policy exception"
+9,What is the return window for standard items after delivery?,returns_exchanges.txt,"14 days,return window"
+10,"If an exchange item is out of stock, what should we offer?",returns_exchanges.txt,"out of stock,refund,store credit"

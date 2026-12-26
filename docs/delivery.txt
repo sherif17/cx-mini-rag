@@ -1,0 +1,26 @@
+CX Knowledge Base: Delivery & Tracking (v1)
+
+1) Standard delivery
+- ETA is shown at checkout and may vary by area and stock availability.
+- Business days are Sunday–Thursday (regional).
+
+2) Late delivery handling
+- First check tracking status and last scan time.
+- If last scan is older than 24 hours: open a courier ticket and inform customer of investigation.
+- If delivery is late by more than 48 hours beyond ETA: offer one of:
+  a) expedited reshipment (if item available)
+  b) cancellation + refund
+  c) wait with proactive updates every 24 hours
+
+3) Failed delivery attempts
+- After 2 failed attempts, order is held for 48 hours.
+- Confirm address, phone number, and preferred delivery time window.
+- If customer cannot be reached: route to "Address Verification" queue.
+
+4) Wrong address / customer moved
+- If not dispatched: update address immediately.
+- If dispatched: courier re-route is not guaranteed; offer cancellation/refund if return-to-sender occurs.
+
+5) Proof of delivery (POD)
+- POD includes time, GPS area (not exact), and recipient name/signature when available.
+- If customer disputes delivery, collect details and escalate to Investigations within 4 hours.

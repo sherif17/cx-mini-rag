@@ -1,0 +1,25 @@
+CX Knowledge Base: Account Access & Security (v1)
+
+1) Password reset
+- Customer can reset via "Forgot Password".
+- If reset email not received: ask to check spam/junk and confirm email spelling.
+- If still missing after 10 minutes: verify account exists and resend reset link once.
+
+2) Locked account
+- Lock triggers: too many login attempts, suspicious activity, payment risk flags.
+- Steps:
+  a) confirm customer identity (2 signals: last order ID + phone OR last 4 digits of card + address area)
+  b) unlock request to Security queue
+- SLA for unlock: within 4 hours (business hours), within 12 hours otherwise.
+
+3) Change email/phone
+- Requires identity verification.
+- If customer lost access to old email: collect ID + selfie (if policy allows) and route to Security.
+- Never share full account details over chat without verification.
+
+4) PII handling (must follow)
+- Mask sensitive info in tickets:
+  - Phone: show last 2 digits only
+  - Emirates ID / national ID: never store full number in notes
+  - Card: never store full PAN; only last 4 digits
+- If customer sends sensitive documents, move them to secure storage and remove from ticket body.

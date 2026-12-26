@@ -1,0 +1,29 @@
+CX Knowledge Base: Complaints Handling & SLAs (v1)
+
+1) Priority definitions
+- High: safety risk, fraud/chargeback, PII breach, VIP escalation, repeated failure affecting many users.
+- Medium: delayed delivery >48h, refund pending >10 business days, account locked >12 hours.
+- Low: general inquiries, minor app issues, change requests.
+
+2) Response SLAs (first response)
+- High: within 30 minutes
+- Medium: within 4 hours
+- Low: within 24 hours
+
+3) Resolution targets
+- High: same day where possible, otherwise daily updates until closure
+- Medium: within 2 business days
+- Low: within 5 business days
+
+4) Escalation rules
+- Escalate to Tier 2 if:
+  - customer contacts 3+ times for same issue
+  - issue impacts payments, security, or legal risk
+  - policy exception needed (refund outside rules)
+- Escalate to Investigations if:
+  - delivery dispute with POD
+  - suspected fraud or account takeover
+
+5) Closure rules
+- Do not close without confirming outcome (refund issued / delivery completed / account restored).
+- If no customer response: send 2 follow-ups over 72 hours before closing.

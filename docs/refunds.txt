@@ -1,0 +1,28 @@
+CX Knowledge Base: Refunds & Chargebacks (v1)
+
+1) Refund eligibility
+- Eligible: duplicate charge, wrong item, damaged item, missing items, service not delivered, cancelled before dispatch.
+- Not eligible: change of mind after delivery (unless within 24 hours and unused), items marked "final sale", digital goods once accessed.
+- Promotions: if a promo was used, refund equals amount paid (promo value is not refunded).
+
+2) Refund timelines
+- Card payments: 5–10 business days (bank-dependent).
+- Apple Pay / Google Pay: usually 3–7 business days.
+- Wallet credit: instant to 24 hours.
+- Cash on delivery: refund as wallet credit only.
+
+3) Partial refunds
+- Missing item: refund that item only.
+- Damaged item: may refund item or offer replacement; customer choice when stock exists.
+- Delivery fee: refunded only if the whole order is cancelled or delivery failed due to our fault.
+
+4) Chargebacks (customer disputes with bank)
+- If a customer opens a chargeback, pause refunds and route to Finance.
+- Collect: order ID, payment reference, delivery proof, chat logs, and any photos.
+- Response SLA to Finance: within 1 business day.
+
+5) What agents should ask for
+- Order ID and date
+- Payment method
+- Photos for damaged items (if applicable)
+- Short description of issue

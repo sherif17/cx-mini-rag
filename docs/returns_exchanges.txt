@@ -1,0 +1,25 @@
+CX Knowledge Base: Returns & Exchanges (v1)
+
+1) Return window
+- Standard items: within 14 days of delivery.
+- Final sale items: not returnable unless damaged/defective.
+- Items must be unused and in original packaging (where applicable).
+
+2) Exchange policy
+- Exchanges allowed for size/color only, subject to stock.
+- If stock unavailable: offer refund or store credit.
+
+3) Return process
+- Create return request in system with reason code.
+- Arrange pickup or provide drop-off instructions based on area.
+- Once item is received and inspected, process:
+  - Refund to original payment method OR wallet credit (depending on payment method)
+  - Replacement shipment for exchanges
+
+4) Common reason codes
+- DAMAGED, WRONG_ITEM, MISSING_PARTS, SIZE_ISSUE, CHANGE_MIND, LATE_DELIVERY, DEFECTIVE
+
+5) Agent checklist
+- Confirm order ID, item(s), reason code
+- Confirm packaging/condition requirement
+- Set customer expectations on timelines (inspection + refund)
